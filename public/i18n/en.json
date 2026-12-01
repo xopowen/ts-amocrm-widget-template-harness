@@ -1,0 +1,11 @@
+{
+  "widget": {
+    "name": "Demo Widget",
+    "description": "Demo amoCRM widget"
+  },
+  "greeting": "Hello, {name}!",
+  "button": {
+    "send": "Send",
+    "reset": "Reset"
+  }
+}

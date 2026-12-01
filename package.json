@@ -1,0 +1,32 @@
+{
+  "name": "amo-widget-template",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build",
+    "build": "node scripts/build.mjs",
+    "preview": "http-server widget -p 8080 -c-1 || echo 'install http-server to preview, or open dev/requirejs-stand/index.html directly'",
+    "check:poc": "node scripts/poc-check.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:fsd": "node scripts/check-fsd.mjs",
+    "check:manifest": "node scripts/check-manifest.mjs",
+    "check:i18n": "node scripts/check-i18n.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^1.0.2",
+    "esbuild": "^0.28.2",
+    "jsdom": "^29.1.1",
+    "requirejs": "^2.3.8",
+    "rollup": "^4.69.1",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "sass": "^1.108.2",
+    "terser": "^5.42.0",
+    "twig": "^3.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

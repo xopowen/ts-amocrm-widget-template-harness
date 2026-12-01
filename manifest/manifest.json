@@ -1,0 +1,31 @@
+{
+  "widget": {
+    "name": "widget.name",
+    "description": "widget.description",
+    "short_description": "widget.short_description",
+    "version": "0.1.0",
+    "interface_version": 2,
+    "init_once": false,
+    "locale": ["ru", "en"],
+    "installation": true,
+    "support": {
+      "link": "https://example.com/support",
+      "email": "support@example.com"
+    }
+  },
+  "tour": {
+    "is_tour": true,
+    "tour_images": {
+      "ru": "",
+      "en": ""
+    },
+    "tour_description": "widget.tour_description"
+  },
+  "locations": [
+    "lcard-1",
+    "llist-0",
+    "settings-0",
+    "salesbot_designer"
+  ],
+  "settings": {}
+}
