@@ -2,8 +2,15 @@
 
 Инструкции для разработки классических JS-виджетов amoCRM, интегрирующихся в конструктор Salesbot.
 
-## Ссылки
+Подробные инструкции — в [SKILL.md](./SKILL.md).
 
-- [amoCRM Salesbot — документация](https://www.amocrm.ru/developers/content/web_sdk/salesbot-2)
-- [JS-Виджет amoCRM — функции обратного вызова](https://www.amocrm.ru/developers/content/integrations/script_js)
-- [Интеграция виджета в Salesbot](https://www.amocrm.ru/developers/content/integrations/salesbot_widget)
+## Когда использовать
+
+При создании или изменении виджета с локацией `salesbot_designer` в amoCRM.
+
+## Кратко
+
+- Точка входа — функция-класс с `this.callbacks`.
+- `salesbotDesignerSettings` — рендерит форму настроек в конструкторе.
+- `onSalesbotDesignerSave` — возвращает JSON-код шага Salesbot.
+- Параметры можно хранить в query string URL для восстановления после перезагрузки.
